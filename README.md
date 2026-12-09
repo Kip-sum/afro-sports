@@ -1,3 +1,6 @@
+<img width="1056" height="610" alt="Screenshot from 2026-12-09 15-31-36" src="https://github.com/user-attachments/assets/ac6bf909-470c-4b87-b19a-89cdf24f9a6a" />
+<img width="1056" height="610" alt="Screenshot from 2026-12-09 15-30-05" src="https://github.com/user-attachments/assets/43dc31b6-e9a3-408e-8917-d7093a775a9e" />
+<img width="1056" height="610" alt="Screenshot from 2026-12-09 15-29-19" src="https://github.com/user-attachments/assets/ce61a20d-c1db-4831-bea5-f62e8276365b" />
 # Afro Sports - Sports Media Platform
 
 A full-stack sports media platform built with React, Flask, and PostgreSQL.
